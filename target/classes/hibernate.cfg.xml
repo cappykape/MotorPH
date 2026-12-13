@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC 
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/WWW_MotorPH_DB
+        </property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">1234</property>
+        <property name="hibernate.dialect">
+        org.hibernate.dialect.MySQLDialect
+        </property>
+        <property name="hibernate.connection.characterEncoding">utf8</property>
+        <property name="hibernate.connection.useUnicode">true</property>
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+
+        <!-- Full package path required — NOT just "model.Employee" -->
+        <mapping class="com.compprog1282025.model.employee.Employee"/>
+        <mapping class="com.compprog1282025.model.employee.Department"/>
+        <mapping class="com.compprog1282025.model.employee.Position"/>
+        <mapping class="com.compprog1282025.model.employee.EmployeePosition"/>
+        <mapping class="com.compprog1282025.model.employee.Compensation"/>
+        <mapping class="com.compprog1282025.model.employee.Attendance"/>
+        <mapping class="com.compprog1282025.model.employee.PayrollRecord"/>
+        <mapping class="com.compprog1282025.model.employee.Request"/>
+        <mapping class="com.compprog1282025.model.user.User"/>
+        <mapping class="com.compprog1282025.model.user.AdminUser"/>
+        <mapping class="com.compprog1282025.model.user.HRUser"/>
+        <mapping class="com.compprog1282025.model.user.FinanceUser"/>
+        <mapping class="com.compprog1282025.model.user.ITUser"/>
+        <mapping class="com.compprog1282025.model.user.OperationsUser"/>
+
+    </session-factory>
+</hibernate-configuration>
